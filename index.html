@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JS-завдання — Киращук М.П., ІК-43</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <h1>Завдання з JavaScript</h1>
+    <p>Киращук Микола Петрович · ІК-43 · № у списку 4 (парний) · варіант 4</p>
+    <nav class="labs-nav">
+      <a href="#lab4" class="active">ЛР №4</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="lab4" class="lab">
+      <h2>Лабораторна робота №4 <small>js/lesson-4.js</small></h2>
+      <p class="hint">Натисніть кнопку завдання. Результат з'явиться у вкладці <b>Console</b> (F12) та у вікні «Console» нижче.</p>
+
+      <div class="grid">
+        <article class="task">
+          <h3>Завдання 1</h3>
+          <p>Час год:хвил → до якої чверті години належить (prompt, alert).</p>
+          <button data-run="task1">Запустити</button>
+        </article>
+        <article class="task">
+          <h3>Завдання 2</h3>
+          <p>Номер дня 1–7 → назва дня тижня (switch-case).</p>
+          <button data-run="task2">Запустити</button>
+        </article>
+        <article class="task">
+          <h3>Завдання 3</h3>
+          <p>Вхід User1 / User2 / User3 з паролем.<br><small>Паролі: pass111, pass222, pass333</small></p>
+          <button data-run="task3">Запустити</button>
+        </article>
+        <article class="task">
+          <h3>Завдання 4</h3>
+          <p>getShippingMessage(country, price, deliveryFee).</p>
+          <button data-run="task4">Запустити</button>
+        </article>
+        <article class="task">
+          <h3>Завдання 5</h3>
+          <p>makeTransaction(quantity, pricePerDroid, customerCredits).</p>
+          <button data-run="task5">Запустити</button>
+        </article>
+        <article class="task">
+          <h3>Завдання 6</h3>
+          <p>makeArray(firstArray, secondArray, maxLength).</p>
+          <button data-run="task6">Запустити</button>
+        </article>
+        <article class="task">
+          <h3>Завдання 7 · варіант 4</h3>
+          <p>Масив C з A і B за формулою, обмін max і першого, сортування бульбашкою.</p>
+          <button data-run="task7">Запустити</button>
+        </article>
+        <article class="task">
+          <h3>Завдання 8</h3>
+          <p>Двовимірний масив: перший/останній елемент, вставка 25 після другого.</p>
+          <button data-run="task8">Запустити</button>
+        </article>
+      </div>
+
+      <!-- Вікно, що дублює console.log / alert / prompt на сторінці -->
+      <div class="console">
+        <div class="console-bar"><span>Console</span><button id="clear-log" type="button">Очистити</button></div>
+        <pre id="log"></pre>
+      </div>
+
+      <!-- Завдання 9: текстовий редактор -->
+      <article class="task task--wide" id="task9">
+        <h3>Завдання 9 · варіант 4 — Текстовий редактор</h3>
+        <div class="toolbar">
+          <button data-toggle="bold" title="Напівжирний"><b>B</b></button>
+          <button data-toggle="italic" title="Курсив"><i>I</i></button>
+          <button data-toggle="underline" title="Підкреслення"><u>U</u></button>
+          <label class="color">Колір <input type="color" id="editor-color" value="#111827"></label>
+          <span class="sep"></span>
+          <button data-case="none" class="on">Як є</button>
+          <button data-case="upper">ВЕЛИКІ</button>
+          <button data-case="lower">малі</button>
+          <button data-case="title">Кожне Слово</button>
+        </div>
+        <div class="editor">
+          <textarea id="editor-input" placeholder="Введіть текст…">Привіт! Це текстовий редактор на JavaScript.</textarea>
+          <div id="editor-output" class="output" aria-live="polite"></div>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="foot">© 2026 Киращук Микола Петрович · КПІ ім. Ігоря Сікорського, ФІОТ</footer>
+
+  <!-- Дублювання виводу консолі на сторінку (для наочності та скріншотів) -->
+  <script>
+    (function () {
+      const log = document.getElementById('log');
+      const fmt = a => typeof a === 'string' ? a : JSON.stringify(a);
+      const write = (cls, text) => {
+        const line = document.createElement('div');
+        line.className = cls;
+        line.textContent = text;
+        log.appendChild(line);
+        log.scrollTop = log.scrollHeight;
+      };
+      const origLog = console.log, origTable = console.table, origAlert = window.alert, origPrompt = window.prompt;
+      console.log = function (...args) {
+        origLog.apply(console, args);
+        if (typeof args[0] === 'string' && args[0].startsWith('%c')) write('run', args[0].slice(2));
+        else write('out', args.map(fmt).join(' '));
+      };
+      console.table = function (data) {
+        origTable.call(console, data);
+        if (Array.isArray(data)) write('out', data.map((r, i) => `${i}: [${[].concat(r).join(', ')}]`).join('\n'));
+      };
+      window.alert = function (msg) { write('alert', '⚠ alert: ' + msg); origAlert(msg); };
+      window.prompt = function (msg, def) { const v = origPrompt(msg, def); write('prompt', `? prompt("${msg}") → ${v === null ? 'null (Cancel)' : JSON.stringify(v)}`); return v; };
+      document.getElementById('clear-log').addEventListener('click', () => { log.innerHTML = ''; });
+    })();
+  </script>
+  <script src="js/lesson-4.js"></script>
+</body>
+</html>
