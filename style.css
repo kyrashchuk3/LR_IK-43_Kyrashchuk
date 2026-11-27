@@ -96,3 +96,8 @@ button:active { transform: scale(.97); }
 @media (max-width: 700px) {
   .editor { grid-template-columns: 1fr; }
 }
+
+/* Закріплене вікно «Console» внизу екрана (спільне для всіх ЛР) */
+.console--dock { position: sticky; bottom: 0; z-index: 10; width: min(100% - 2rem, 70rem); margin: 1rem auto 0; border-radius: 12px 12px 0 0; }
+.console--dock #log { max-height: 38vh; min-height: 8rem; }
+.lab + .lab { margin-top: 3rem; padding-top: 1rem; border-top: 2px dashed var(--line); }

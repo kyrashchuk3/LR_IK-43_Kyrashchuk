@@ -11,14 +11,15 @@
     <h1>Завдання з JavaScript</h1>
     <p>Киращук Микола Петрович · ІК-43 · № у списку 4 (парний) · варіант 4</p>
     <nav class="labs-nav">
-      <a href="#lab4" class="active">ЛР №4</a>
+      <a href="#lab4">ЛР №4</a>
+      <a href="#lab5">ЛР №5</a>
     </nav>
   </header>
 
   <main>
     <section id="lab4" class="lab">
       <h2>Лабораторна робота №4 <small>js/lesson-4.js</small></h2>
-      <p class="hint">Натисніть кнопку завдання. Результат з'явиться у вкладці <b>Console</b> (F12) та у вікні «Console» нижче.</p>
+      <p class="hint">Натисніть кнопку завдання. Результат з'явиться у вкладці <b>Console</b> (F12) та у вікні «Console» внизу екрана.</p>
 
       <div class="grid">
         <article class="task">
@@ -63,12 +64,6 @@
         </article>
       </div>
 
-      <!-- Вікно, що дублює console.log / alert / prompt на сторінці -->
-      <div class="console">
-        <div class="console-bar"><span>Console</span><button id="clear-log" type="button">Очистити</button></div>
-        <pre id="log"></pre>
-      </div>
-
       <!-- Завдання 9: текстовий редактор -->
       <article class="task task--wide" id="task9">
         <h3>Завдання 9 · варіант 4 — Текстовий редактор</h3>
@@ -89,7 +84,66 @@
         </div>
       </article>
     </section>
+
+    <section id="lab5" class="lab">
+      <h2>Лабораторна робота №5 <small>js/lesson-5.js</small></h2>
+      <p class="hint">Об'єкти, методи об'єкта, масиви об'єктів, деструктуризація, callback, стрілочні функції, перебираючі методи. Варіант 4.</p>
+      <div class="grid">
+        <article class="task">
+          <h3>1.1 Об'єкт</h3>
+          <p>Завдання 4, 10: доступ до властивостей, оператор in.</p>
+          <button data-run5="lr5_object">Запустити</button>
+        </article>
+        <article class="task">
+          <h3>1.2 Методи об'єкта</h3>
+          <p>Завдання 4, 9: Object.keys(), Object.fromEntries().</p>
+          <button data-run5="lr5_methods">Запустити</button>
+        </article>
+        <article class="task">
+          <h3>1.3 Масив об'єктів</h3>
+          <p>Завдання 4, 7: push(), пошук індексу та splice().</p>
+          <button data-run5="lr5_arrayOfObjects">Запустити</button>
+        </article>
+        <article class="task">
+          <h3>1.4 Деструктуризація</h3>
+          <p>Завдання 4, 8, 9: вкладена, у параметрах, з перейменуванням.</p>
+          <button data-run5="lr5_destructuring">Запустити</button>
+        </article>
+        <article class="task">
+          <h3>1.5 Callback-функції</h3>
+          <p>Завдання 4, 8: checkAge(onSuccess, onError), getSquare(callback).</p>
+          <button data-run5="lr5_callbacks">Запустити</button>
+        </article>
+        <article class="task">
+          <h3>1.6 Стрілочні функції</h3>
+          <p>Завдання 4, 5: findMax, calculateDiscount.</p>
+          <button data-run5="lr5_arrows">Запустити</button>
+        </article>
+        <article class="task">
+          <h3>1.7 Стрілочні функції як колбеки</h3>
+          <p>Завдання 1, 4, 9: processNumber, setTimeout, Promise.</p>
+          <button data-run5="lr5_arrowCallbacks">Запустити</button>
+        </article>
+        <article class="task">
+          <h3>1.8 Перебираючі методи</h3>
+          <p>Завдання 4, 6, 8: find(), some(), reduce().</p>
+          <button data-run5="lr5_iterators">Запустити</button>
+        </article>
+        <article class="task">
+          <h3>Завдання №2</h3>
+          <p>12 практичних контрольних завдань: book, students, map/filter/find…</p>
+          <button data-run5="lr5_task2">Запустити</button>
+        </article>
+      </div>
+    </section>
   </main>
+
+      <!-- Вікно, що дублює console.log / alert / prompt на сторінці -->
+  <div class="console console--dock">
+    <div class="console-bar"><span>Console</span><button id="clear-log" type="button">Очистити</button></div>
+    <pre id="log"></pre>
+  </div>
+
 
   <footer class="foot">© 2026 Киращук Микола Петрович · КПІ ім. Ігоря Сікорського, ФІОТ</footer>
 
@@ -121,5 +175,6 @@
     })();
   </script>
   <script src="js/lesson-4.js"></script>
+  <script src="js/lesson-5.js"></script>
 </body>
 </html>
