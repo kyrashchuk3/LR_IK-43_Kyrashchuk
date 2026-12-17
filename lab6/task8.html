@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ЛР №6 · Варіант 8 — Киращук М.П., ІК-43</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <h1>Лабораторна робота №6 · Варіант 8</h1>
+    <p>DOM. Події. Об'єкт події · Киращук Микола Петрович, ІК-43 · task8.html + js/task8.js</p>
+    <nav class="tasks-nav">
+      <a href="../index.html#lab6">← Усі ЛР</a>
+      <a href="task2.html">Варіант 2</a>
+      <a href="task4.html">Варіант 4</a>
+      <a href="task6.html">Варіант 6</a>
+      <a href="task7.html">Варіант 7</a>
+      <a href="task8.html" class="active">Варіант 8</a>
+      <a href="task9.html">Варіант 9</a>
+      <a href="task10.html">Варіант 10</a>
+    </nav>
+  </header>
+
+  <main>
+    <p class="condition">Скрипт форми логіна: подія <b>submit</b> без перезавантаження сторінки, перевірка незаповнених полів через JS (alert), збір значень через <b>form.elements</b> в об'єкт, вивід у консоль і <b>reset()</b>.</p>
+    <!-- TASK-START -->
+      <div class="task-box">
+        <h2>Завдання 8</h2>
+        <form class="login-form">
+          <label>
+            Email
+            <input type="email" name="email" />
+          </label>
+          <label>
+            Password
+            <input type="password" name="password" />
+          </label>
+          <button type="submit">Log in</button>
+        </form>
+      </div>
+    <!-- TASK-END -->
+  </main>
+
+  <div class="console console--dock">
+    <div class="console-bar"><span>Console</span><button id="clear-log" type="button">Очистити</button></div>
+    <pre id="log"></pre>
+  </div>
+  <footer class="foot">© 2026 Киращук Микола Петрович · КПІ ім. Ігоря Сікорського, ФІОТ</footer>
+
+  <script src="js/console.js"></script>
+  <script src="js/task8.js"></script>
+</body>
+</html>

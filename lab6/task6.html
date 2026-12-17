@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ЛР №6 · Варіант 6 — Киращук М.П., ІК-43</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <h1>Лабораторна робота №6 · Варіант 6</h1>
+    <p>DOM. Події. Об'єкт події · Киращук Микола Петрович, ІК-43 · task6.html + js/task6.js</p>
+    <nav class="tasks-nav">
+      <a href="../index.html#lab6">← Усі ЛР</a>
+      <a href="task2.html">Варіант 2</a>
+      <a href="task4.html">Варіант 4</a>
+      <a href="task6.html" class="active">Варіант 6</a>
+      <a href="task7.html">Варіант 7</a>
+      <a href="task8.html">Варіант 8</a>
+      <a href="task9.html">Варіант 9</a>
+      <a href="task10.html">Варіант 10</a>
+    </nav>
+  </header>
+
+  <main>
+    <p class="condition">Розмітка: текст, маркований список. Натиснувши кнопку <b>"Подвоїти"</b>, змінити значення в кожному елементі списку; повторний натиск змінює їх знову (як на рисунках результату: 1, 4, 8 → 1, 16, 64).</p>
+    <!-- TASK-START -->
+      <div class="task-box">
+        <h2>Завдання 6</h2>
+        <ul class="numbers">
+          <li>1</li>
+          <li>4</li>
+          <li>8</li>
+          <li>16</li>
+          <li>20</li>
+          <li>30</li>
+        </ul>
+        <button type="button" id="double-btn">Подвоїти</button>
+      </div>
+    <!-- TASK-END -->
+  </main>
+
+  <div class="console console--dock">
+    <div class="console-bar"><span>Console</span><button id="clear-log" type="button">Очистити</button></div>
+    <pre id="log"></pre>
+  </div>
+  <footer class="foot">© 2026 Киращук Микола Петрович · КПІ ім. Ігоря Сікорського, ФІОТ</footer>
+
+  <script src="js/console.js"></script>
+  <script src="js/task6.js"></script>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ЛР №6 · Варіант 4 — Киращук М.П., ІК-43</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <h1>Лабораторна робота №6 · Варіант 4</h1>
+    <p>DOM. Події. Об'єкт події · Киращук Микола Петрович, ІК-43 · task4.html + js/task4.js</p>
+    <nav class="tasks-nav">
+      <a href="../index.html#lab6">← Усі ЛР</a>
+      <a href="task2.html">Варіант 2</a>
+      <a href="task4.html" class="active">Варіант 4</a>
+      <a href="task6.html">Варіант 6</a>
+      <a href="task7.html">Варіант 7</a>
+      <a href="task8.html">Варіант 8</a>
+      <a href="task9.html">Варіант 9</a>
+      <a href="task10.html">Варіант 10</a>
+    </nav>
+  </header>
+
+  <main>
+    <p class="condition">Розмітка: текст, блок (div), дві кнопки. <b>"Зменшити"</b> робить квадрат менше на 15 пікселів, <b>"Збільшити"</b> — більше на 15 пікселів; кожен повторний натиск — ще на 15px.</p>
+    <!-- TASK-START -->
+      <div class="task-box">
+        <h2>Завдання 4</h2>
+        <div class="square"></div>
+        <div class="row">
+          <button type="button" data-action="decrease">Зменшити</button>
+          <button type="button" data-action="increase">Збільшити</button>
+        </div>
+      </div>
+    <!-- TASK-END -->
+  </main>
+
+  <div class="console console--dock">
+    <div class="console-bar"><span>Console</span><button id="clear-log" type="button">Очистити</button></div>
+    <pre id="log"></pre>
+  </div>
+  <footer class="foot">© 2026 Киращук Микола Петрович · КПІ ім. Ігоря Сікорського, ФІОТ</footer>
+
+  <script src="js/console.js"></script>
+  <script src="js/task4.js"></script>
+</body>
+</html>

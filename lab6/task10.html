@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ЛР №6 · Варіант 10 — Киращук М.П., ІК-43</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <h1>Лабораторна робота №6 · Варіант 10</h1>
+    <p>DOM. Події. Об'єкт події · Киращук Микола Петрович, ІК-43 · task10.html + js/task10.js</p>
+    <nav class="tasks-nav">
+      <a href="../index.html#lab6">← Усі ЛР</a>
+      <a href="task2.html">Варіант 2</a>
+      <a href="task4.html">Варіант 4</a>
+      <a href="task6.html">Варіант 6</a>
+      <a href="task7.html">Варіант 7</a>
+      <a href="task8.html">Варіант 8</a>
+      <a href="task9.html">Варіант 9</a>
+      <a href="task10.html" class="active">Варіант 10</a>
+    </nav>
+  </header>
+
+  <main>
+    <p class="condition">Введіть число 1–100 і натисніть <b>Create</b> — у div#boxes рендериться колекція квадратів (перший 30×30px, кожен наступний +10px, випадковий колір). <b>Destroy</b> очищає колекцію.</p>
+    <!-- TASK-START -->
+      <div class="task-box" style="display:block">
+        <h2>Завдання 10</h2>
+        <div id="controls">
+          <input type="number" min="1" max="100" step="1" />
+          <button type="button" data-create>Create</button>
+          <button type="button" data-destroy>Destroy</button>
+        </div>
+        <div id="boxes"></div>
+      </div>
+    <!-- TASK-END -->
+  </main>
+
+  <div class="console console--dock">
+    <div class="console-bar"><span>Console</span><button id="clear-log" type="button">Очистити</button></div>
+    <pre id="log"></pre>
+  </div>
+  <footer class="foot">© 2026 Киращук Микола Петрович · КПІ ім. Ігоря Сікорського, ФІОТ</footer>
+
+  <script src="js/console.js"></script>
+  <script src="js/task10.js"></script>
+</body>
+</html>

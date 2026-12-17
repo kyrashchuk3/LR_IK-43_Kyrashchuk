@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ЛР №6 · Варіант 7 — Киращук М.П., ІК-43</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <h1>Лабораторна робота №6 · Варіант 7</h1>
+    <p>DOM. Події. Об'єкт події · Киращук Микола Петрович, ІК-43 · task7.html + js/task7.js</p>
+    <nav class="tasks-nav">
+      <a href="../index.html#lab6">← Усі ЛР</a>
+      <a href="task2.html">Варіант 2</a>
+      <a href="task4.html">Варіант 4</a>
+      <a href="task6.html">Варіант 6</a>
+      <a href="task7.html" class="active">Варіант 7</a>
+      <a href="task8.html">Варіант 8</a>
+      <a href="task9.html">Варіант 9</a>
+      <a href="task10.html">Варіант 10</a>
+    </nav>
+  </header>
+
+  <main>
+    <p class="condition">Скрипт рахує кількість категорій в <b>ul#categories</b> (li.item) і для кожної виводить у консоль заголовок h2 та кількість вкладених li. Використано forEach() і навігацію по DOM.</p>
+    <!-- TASK-START -->
+      <div class="task-box">
+        <h2>Завдання 7</h2>
+        <ul id="categories">
+          <li class="item">
+            <h2>Animals</h2>
+            <ul>
+              <li>Cat</li>
+              <li>Hamster</li>
+              <li>Horse</li>
+              <li>Parrot</li>
+            </ul>
+          </li>
+          <li class="item">
+            <h2>Products</h2>
+            <ul>
+              <li>Bread</li>
+              <li>Parsley</li>
+              <li>Cheese</li>
+            </ul>
+          </li>
+          <li class="item">
+            <h2>Technologies</h2>
+            <ul>
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+              <li>React</li>
+              <li>Node.js</li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    <!-- TASK-END -->
+  </main>
+
+  <div class="console console--dock">
+    <div class="console-bar"><span>Console</span><button id="clear-log" type="button">Очистити</button></div>
+    <pre id="log"></pre>
+  </div>
+  <footer class="foot">© 2026 Киращук Микола Петрович · КПІ ім. Ігоря Сікорського, ФІОТ</footer>
+
+  <script src="js/console.js"></script>
+  <script src="js/task7.js"></script>
+</body>
+</html>
